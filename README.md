@@ -24,7 +24,7 @@ I'm a Computer Science & Artificial Intelligence graduate focused on building pr
 
 ## 🛠️ Tech Stack
 
-- **Languages:** Python, C++, SQL, Prolog
+- **Languages:** Python, C++, Java
 - **AI & ML:** PyTorch, Scikit-learn, Hugging Face, Transformers
 - **Generative AI:** LLMs, RAG, LangChain, LangGraph, Prompt Engineering
 - **Vector Databases:** ChromaDB, Supabase pgvector
