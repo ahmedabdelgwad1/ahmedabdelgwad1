@@ -1,57 +1,19 @@
-# Hi, I'm Ahmed Abdelgwad 👋
+# Hi, I'm Ahmed Abdelgwad
 
-### Fresh Graduate in Computer Science & Artificial Intelligence
-**AI/ML | Generative AI | NLP | RAG | Agentic AI**
+AI engineer building practical AI systems: retrieval-augmented generation, LLM agents and Python backends. Based in Alexandria, Egypt.
 
-📍 Alexandria, Egypt
+## Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed--abdelgwad)
-[![Email](https://img.shields.io/badge/Email-ahmedabdelgwa135%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmedabdelgwa135@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ahmedabdelgwad1-181717?style=flat&logo=github&logoColor=white)](https://github.com/ahmedabdelgwad1)
+- **[Museum-AI-Assistant](https://github.com/ahmedabdelgwad1/Museum-AI-Assistant)** - Bilingual voice and text guide for the Bibliotheca Alexandrina Antiquities Museum: RAG over an artifact catalogue, DINOv2 image matching and a LiveKit voice agent. [Live demo](https://museum-ai-assistant.vercel.app)
+- **[plant_disease](https://github.com/ahmedabdelgwad1/plant_disease)** - Bilingual plant disease diagnosis: a six-agent LangGraph pipeline that reads a leaf photo and grounds the answer in a crop knowledge base. [Live demo](https://ahmedabdelgwad1.github.io/plant_disease/)
+- **[QA_RAG](https://github.com/ahmedabdelgwad1/QA_RAG)** - Document question answering with RAG: LangChain, ChromaDB and Groq behind a Streamlit UI, organised as clean architecture.
+- **[portflio](https://github.com/ahmedabdelgwad1/portflio)** - Personal portfolio site with an AI chat assistant and CV, built with Flask and shipped with Docker.
 
----
+## Tools I work with
 
-## 👨‍💻 About Me
+Python, LangGraph, LangChain, FastAPI, ChromaDB, pgvector, Streamlit, Docker.
 
-I'm a Computer Science & Artificial Intelligence graduate focused on building practical AI applications using Machine Learning, NLP, Generative AI, RAG, and Agentic AI.
+## Contact
 
-- 🎓 **B.Sc. in Computer Science & Artificial Intelligence**
-- 🚀 **DEPI** — Generative AI Professional Track
-- 🤖 Interested in LLMs, RAG, Agentic AI, and NLP
-- 🛠️ Experienced with Python, LangGraph, LangChain, FastAPI, and Docker
-
----
-
-## 🛠️ Tech Stack
-
-- **Languages:** Python, C++, Java
-- **AI & ML:** PyTorch, Scikit-learn, Hugging Face, Transformers
-- **Generative AI:** LLMs, RAG, LangChain, LangGraph, Prompt Engineering
-- **Vector Databases:** ChromaDB, Supabase pgvector
-- **Backend & Deployment:** FastAPI, Flask, Streamlit, Docker, REST APIs
-
----
-
-## 🌟 Featured Projects
-
-### 🏛️ [Museum AI Assistant](https://github.com/ahmedabdelgwad1/Museum-AI-Assistant)
-Bilingual voice & text museum assistant using Corrective RAG and Agentic AI workflows.  
-`Python` · `LangGraph` · `Groq` · `pgvector` · `FastAPI` · `Docker`
-
-### 🌿 [Plant Disease Diagnosis System](https://github.com/ahmedabdelgwad1/plant_disease)
-Multi-agent AI system combining image analysis with domain-specific knowledge retrieval.  
-`Python` · `LangGraph` · `ChromaDB` · `FastAPI` · `Streamlit`
-
-### 📚 [QA RAG](https://github.com/ahmedabdelgwad1/QA_RAG)
-Modular document question-answering system built with Clean Architecture and RAG.  
-`Python` · `ChromaDB` · `LangChain` · `Groq` · `Streamlit`
-
----
-
-## 📫 Connect With Me
-
-I'm open to opportunities in AI, Machine Learning, NLP, and Generative AI.
-
-- 💼 **LinkedIn:** [linkedin.com/in/ahmed--abdelgwad](https://www.linkedin.com/in/ahmed--abdelgwad)
-- ✉️ **Email:** [ahmedabdelgwa135@gmail.com](mailto:ahmedabdelgwa135@gmail.com)
-- 🐙 **GitHub:** [github.com/ahmedabdelgwad1](https://github.com/ahmedabdelgwad1)
+- LinkedIn: [linkedin.com/in/ahmed--abdelgwad](https://www.linkedin.com/in/ahmed--abdelgwad)
+- Email: [ahmedabdelgwa135@gmail.com](mailto:ahmedabdelgwa135@gmail.com)
