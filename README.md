@@ -1,64 +1,43 @@
 # Ahmed Abdelgwad
 
-**AI Engineer**
+AI Engineer - Generative AI, RAG and Computer Vision - Alexandria, Egypt
 
-+20 100 978 0937 | [ahmedabdelgwa135@gmail.com](mailto:ahmedabdelgwa135@gmail.com) | Alexandria, Egypt | [LinkedIn](https://www.linkedin.com/in/ahmed--abdelgwad) | [GitHub](https://github.com/ahmedabdelgwad1) | [Portfolio](https://ahmedabdelgwad1.github.io/portfolio/)
+[ahmedabdelgwa135@gmail.com](mailto:ahmedabdelgwa135@gmail.com) | [LinkedIn](https://www.linkedin.com/in/ahmed--abdelgwad) | [GitHub](https://github.com/ahmedabdelgwad1) | [Portfolio](https://ahmedabdelgwad1.github.io/portfolio/) | +20 100 978 0937
 
-## Professional Summary
+## What I build
 
-AI Engineer specializing in Generative AI, Agentic AI, Advanced RAG Systems, and Computer Vision. Skilled in Python, LangGraph, LangChain, Transformers, and deep learning frameworks, with hands-on experience building and deploying real-world AI agents and RAG pipelines.
+I build AI systems end to end in Python: retrieval-augmented generation over real document sets, agentic LLM pipelines that verify their own answers, and vision models wired into products people actually use. Recent work runs from a bilingual museum guide that answers visitors from an artifact catalogue and recognises exhibits by photo, to a six-agent plant diagnosis pipeline that reads a leaf and replies in Arabic or English.
+
+## Featured Projects
+
+**[Interactive AI Tourist Robot (HORUS)](https://github.com/ahmedabdelgwad1/Museum-AI-Assistant)** - Graduation project. Multimodal museum guide robot with an agentic CRAG pipeline using LangGraph and Llama-3, reaching 94% faithfulness. LiveKit WebRTC for bilingual real-time voice, plus MediaPipe, YOLOv8 and DINOv2 for gaze, gesture and exhibit recognition.
+`Python` `LangGraph` `Llama-3` `LiveKit` `MediaPipe` `YOLOv8` `DINOv2`
+[Repo](https://github.com/ahmedabdelgwad1/Museum-AI-Assistant) - [Live demo](https://museum-ai-assistant.vercel.app)
+
+**[AgriVinka: AI-Powered Plant Disease Diagnosis Platform](https://github.com/ahmedabdelgwad1/plant_disease)** - Multimodal AI agent built on LangGraph with the PlantNet API and verification nodes. Hybrid vector and lexical retrieval with ChromaDB and BAAI/bge-m3, deployed with FastAPI for real-time interaction.
+`Python` `LangGraph` `ChromaDB` `BAAI/bge-m3` `FastAPI`
+[Repo](https://github.com/ahmedabdelgwad1/plant_disease) - [Live demo](https://ahmedabdelgwad1.github.io/plant_disease/)
+
+**[RAG-based Question Answering System](https://github.com/ahmedabdelgwad1/QA_RAG)** - Context-aware question answering over your own documents, with optimised vector retrieval behind a Streamlit UI.
+`Python` `LangChain` `ChromaDB` `Google Gemini` `Streamlit`
+[Repo](https://github.com/ahmedabdelgwad1/QA_RAG)
+
+**[Portfolio](https://github.com/ahmedabdelgwad1/portfolio)** - Personal site with an AI chat assistant and CV.
+`Python` `Flask` `Docker`
+[Repo](https://github.com/ahmedabdelgwad1/portfolio) - [Live demo](https://ahmedabdelgwad1.github.io/portfolio/)
+
+## Experience
+
+**Python & AI Instructor (Part-time)**, Black Horse Courses - Apr 2026 to Aug 2026
+Taught Python and AI fundamentals through the Shababna Initiative and mentored students on hands-on AI projects.
+
+**Generative AI Intern**, Digital Egypt Pioneers Initiative (DEPI) - Nov 2025 to Jul 2026
+Worked across LLMs, GANs, Hugging Face, NLP, attention models and transfer learning, from data preprocessing to deployed projects.
 
 ## Education
 
-**Bachelor's Degree in Computer Science and Artificial Intelligence** - Pharos University in Alexandria, 2022 - 2026
+B.Sc. Computer Science and Artificial Intelligence, Pharos University in Alexandria, 2022 - 2026, GPA 3.23/4.00.
 
-Cumulative GPA: 3.23 / 4.00
+## Stack
 
-## Professional Experience
-
-**Python & AI Instructor (Part-time)** - Black Horse Courses, Apr 2026 - Aug 2026
-- Taught Python and AI fundamentals through the Shababna Initiative.
-- Mentored students in hands-on AI projects and problem-solving.
-- Connected academic concepts with practical industry applications.
-
-**Generative AI Intern** - Digital Egypt Pioneers Initiative (DEPI), Nov 2025 - Jul 2026
-- Specialized in Generative AI, including LLMs, GANs, and Hugging Face.
-- Developed skills in NLP, attention models, deep learning, and transfer learning.
-- Applied Python, PyTorch, and modern AI frameworks to real-world scenarios.
-
-## Certifications & Training
-
-**Diploma in Machine Learning** - GSkilled Academy, Apr 2025 - Mar 2026
-Comprehensive curriculum covering supervised and unsupervised learning (XGBoost, SVMs, PCA), focused on model optimization, hyperparameter tuning, and data science libraries like Scikit-learn, Pandas, and NumPy.
-
-**Advanced NLP Track** - Route IT Training Center, Jul 2025 - Nov 2025
-Specialized in sequence-to-sequence modeling and modern Transformer architectures (BERT, GPT, T5), with hands-on experience in fine-tuning LLMs, implementing attention mechanisms, and applying text processing techniques like NER and sentiment analysis.
-
-## Projects
-
-### [Interactive AI Tourist Robot (Graduation Project)](https://github.com/ahmedabdelgwad1/Museum-AI-Assistant) - [Live demo](https://museum-ai-assistant.vercel.app)
-Developed HORUS, a multimodal museum guide robot with an agentic CRAG pipeline using LangGraph and Llama-3, achieving 94% faithfulness. Integrated LiveKit WebRTC for bilingual real-time voice interaction and implemented computer vision using MediaPipe, YOLOv8, and DINOv2 for gaze, gesture, and exhibit recognition.
-
-### [AgriVinka: AI-Powered Plant Disease Diagnosis Platform](https://github.com/ahmedabdelgwad1/plant_disease) - [Live demo](https://ahmedabdelgwad1.github.io/plant_disease/)
-Developed a multimodal AI agent using LangGraph, the PlantNet API, and verification nodes. Implemented hybrid vector/lexical retrieval with ChromaDB and BAAI/bge-m3, deployed with FastAPI for real-time interaction.
-
-### [RAG-based Question Answering System](https://github.com/ahmedabdelgwad1/QA_RAG)
-Built a context-aware RAG-based QA system using Google Gemini API, LangChain, and ChromaDB for optimized vector retrieval.
-
-### [Portfolio](https://github.com/ahmedabdelgwad1/portfolio) - [Live demo](https://ahmedabdelgwad1.github.io/portfolio/)
-Personal portfolio site with an AI chat assistant and CV, built with Flask and deployed with Docker.
-
-## Technical Skills
-
-- **Languages:** Python, C++, Java
-- **AI & NLP:** Large Language Models (LLMs), Agentic AI, Retrieval-Augmented Generation (RAG), Prompt Engineering, Transformers (BERT, T5, GPT), Deep Learning, Machine Learning
-- **Frameworks & Libraries:** PyTorch, TensorFlow, LangChain, LangGraph, Scikit-learn, Pandas, NumPy
-- **Vector Databases:** ChromaDB, Supabase (pgvector), FAISS, Pinecone
-- **Deployment & Tools:** FastAPI, Docker, REST APIs, Git, GitHub, VS Code, Google Colab, Jupyter Notebooks
-- **Model Evaluation:** Precision, Recall, F1-score, AUC-ROC
-- **Specialized Areas:** Generative AI (LLMs & RAG), Computer Vision, Data Preprocessing, Model Optimization, Sequence Modeling
-
-## Languages
-
-- Arabic: Native
-- English: B2
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
