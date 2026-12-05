@@ -10,8 +10,8 @@ AI Engineer specializing in Generative AI, Agentic AI, Advanced RAG Systems, and
 
 ## Education
 
-**Bachelor's Degree in Computer Science and Artificial Intelligence**
-Pharos University in Alexandria, 2022 - 2026
+**Bachelor's Degree in Computer Science and Artificial Intelligence** - Pharos University in Alexandria, 2022 - 2026
+
 Cumulative GPA: 3.23 / 4.00
 
 ## Professional Experience
